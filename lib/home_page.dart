@@ -30,7 +30,7 @@ class _HomePageState extends State<HomePage> {
 
       appBar: AppBar(
         title: const Text(
-          "Firebase Canedo ",
+          "Firebase_Canedo ",
           style: TextStyle(color: Colors.white),
         ),
         backgroundColor: darkGrey,
